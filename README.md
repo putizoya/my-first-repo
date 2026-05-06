@@ -1,2 +1,1 @@
-Halo ini repo pertama saya
-belajar devnet solana
+ini update kedua biar repo terlihat aktif
